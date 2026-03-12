@@ -23,3 +23,9 @@ O projeto foi organizado em dois pacotes:
 - Adicionar combustível
 - Registrar consumo de combustível
 - Exibir as informações do veículo
+
+---
+
+## Contribuição
+
+Giovanna Fernandes Pereira | RM: 565434
